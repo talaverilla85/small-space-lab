@@ -35,7 +35,7 @@ export const learnArticles: LearnArticle[] = [
   "title": "Where to store suitcases in a small apartment",
   "description": "Compare suitcase storage by opening size, nesting footprint and retrieval clearance using a worked example and a practical fit worksheet.",
   "category": "Storage",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "readTime": "5 min",
   "intro": "A suitcase needs two spaces: somewhere to live between trips, and enough room to get it out. Start with the bags you own, not a new storage purchase.",
   "quickAnswer": "Measure the narrowest opening, the stored footprint and the clear withdrawal path. Nest compatible cases only after a physical trial, and keep frequently used bags easy to retrieve.",
