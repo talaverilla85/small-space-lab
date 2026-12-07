@@ -30,6 +30,72 @@ export type LearnArticle = {
 };
 
 export const learnArticles: LearnArticle[] = [
+  {
+  "slug": "suitcase-storage-small-apartment",
+  "title": "Where to store suitcases in a small apartment",
+  "description": "Compare suitcase storage by opening size, nesting footprint and retrieval clearance using a worked example and a practical fit worksheet.",
+  "category": "Storage",
+  "updated": "2026-12-07",
+  "readTime": "5 min",
+  "intro": "A suitcase needs two spaces: somewhere to live between trips, and enough room to get it out. Start with the bags you own, not a new storage purchase.",
+  "quickAnswer": "Measure the narrowest opening, the stored footprint and the clear withdrawal path. Nest compatible cases only after a physical trial, and keep frequently used bags easy to retrieve.",
+  "sections": [
+    {
+      "heading": "Measure three things before choosing a location",
+      "paragraphs": [
+        "Record each case's outside length, width and depth, including wheels and handles. Measure the narrowest opening of each storage location, not just its interior. Finally measure the clear floor area in front of it with doors open.",
+        "Check the actual case in the proposed orientation. A rectangular calculation is a screening test, not a guarantee of fit."
+      ]
+    },
+    {
+      "heading": "Calculate the footprint of nesting",
+      "paragraphs": [
+        "Consider three hypothetical cases measuring 75 × 50 × 30 cm, 65 × 43 × 26 cm and 55 × 35 × 23 cm. Stored flat and separately, their combined rectangular footprint is 3,750 + 2,795 + 1,925 = 8,470 cm².",
+        "If they physically nest without force, the largest case alone occupies 3,750 cm², a reduction of 4,720 cm² (about 56%). External dimensions alone cannot establish nesting compatibility; test the actual interiors.",
+        "Keeping the smallest case separate for frequent trips raises the footprint to 5,675 cm², still about 33% below separate storage. These are footprint comparisons, not guaranteed reclaimed usable floor area."
+      ]
+    },
+    {
+      "heading": "Compare a bed cavity with a closet",
+      "paragraphs": [
+        "A bed cavity 80 × 60 cm with a 28 cm opening fails the 30 cm thickness of the large case despite sufficient floor area. A low closet compartment 55 cm wide, 35 cm deep and 80 cm high can nominally hold that case upright (50 × 30 cm footprint), provided the actual door opening and withdrawal route work.",
+        "For a straight horizontal pull of a 75 cm long case from under a bed, a 60 cm clear aisle is insufficient to withdraw it completely without changing direction. Test the actual maneuver rather than assuming it will turn."
+      ]
+    },
+    {
+      "heading": "Make a fit and access worksheet",
+      "paragraphs": [
+        "Create one row per candidate location using the fields below. Reject locations that fail the physical fit or obstruct doors or walking routes. Among passing locations, favor the one that requires fewer unrelated items to be moved.",
+        "If using a suitcase to hold household items, record where those items will go while traveling; otherwise the apparent storage gain disappears on departure day."
+      ],
+      "bullets": [
+        "Location and narrowest opening (width × height)",
+        "Internal width × depth × height and bag orientation",
+        "Clear withdrawal distance and number of other items to move",
+        "Physical trial: pass or fail; alternative location if needed"
+      ]
+    },
+    {
+      "heading": "Test the layout before buying storage",
+      "paragraphs": [
+        "Use the free studio planner to compare the room's furniture layout and available floor area. On your own measured sketch, mark the suitcase footprint and withdrawal area separately. Confirm the result with the actual bag before buying a cabinet or moving furniture.",
+        "Repeat the retrieval test with the room in its normal everyday arrangement, not just when it is freshly cleared."
+      ]
+    }
+  ],
+  "checklist": [
+    "Measured cases including wheels and handles",
+    "Measured narrowest opening and interior",
+    "Tested nesting without force",
+    "Checked withdrawal path with doors open",
+    "Planned where suitcase contents go during travel",
+    "Kept frequently used bags accessible"
+  ],
+  "related": [
+    "under-bed-storage-that-stays-usable",
+    "small-apartment-storage-audit"
+  ]
+},
   adjustableWallRailArticle,
   compactToiletArticle,
   retractableHooksArticle,
