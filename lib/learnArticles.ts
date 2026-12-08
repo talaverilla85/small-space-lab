@@ -31,6 +31,71 @@ export type LearnArticle = {
 
 export const learnArticles: LearnArticle[] = [
   {
+  "slug": "food-container-storage-small-kitchen",
+  "title": "How to organize food containers and lids in a small kitchen",
+  "description": "Measure drawer capacity, match lid families and compare nested and assembled food-container storage with a worked example and a return test.",
+  "category": "Storage",
+  "updated": "2026-12-08",
+  "readTime": "6 min",
+  "intro": "A drawer that looks tidy when lunch boxes are out of the house can overflow when everything comes back. Plan for the full collection and the way you actually use it, before buying an organizer.",
+  "quickAnswer": "Group boxes by compatible lids, count peak simultaneous use, measure the full returned stacks and test both retrieval and return. Keep daily boxes assembled if that reduces friction; nest compatible extras only where they fit.",
+  "sections": [
+    {
+      "heading": "Count the boxes you actually need",
+      "paragraphs": [
+        "Over a normal week, note the peak simultaneous number of boxes in lunch bags, the refrigerator, freezer or awaiting washing, grouped by compatible lid family. If four lunch boxes and two larger boxes are needed at once, one spare of each gives an initial target of five and three. This is a hypothetical example, not a household quota.",
+        "Match lids to bodies before deciding what to keep. Set unmatched pieces aside until the inventory is complete. Trial your target before discarding anything."
+      ]
+    },
+    {
+      "heading": "Measure the opening and the full stacks",
+      "paragraphs": [
+        "Measure the narrowest drawer opening and usable internal width, depth and height, including rails and any obstruction. In a hypothetical 40 × 45 cm drawer with 12 cm usable height, the nominal base is 1,800 cm².",
+        "Four assembled 20 × 15 × 6 cm boxes occupy 1,200 cm² in one layer, or 600 cm² in two stacks of two if they stack securely. The latter uses all 12 cm of nominal height. A hypothetical measured nested stack 9 cm tall occupies 300 cm², plus 300 cm² for a flat lid pile: the same 600 cm² footprint, but 3 cm nominal overhead above the bodies. Neither arrangement guarantees clearance or finger access."
+      ]
+    },
+    {
+      "heading": "Fit two incompatible families in one drawer",
+      "paragraphs": [
+        "Imagine the same drawer with family A: four 20 × 15 cm boxes, measured nested height 9 cm; and family B: three 15 × 10 cm boxes, measured nested height 8 cm. Assume each flat lid stack fits its corresponding footprint and is shorter than the opening.",
+        "Allocate A bodies and lids side by side in a 40 × 15 cm row, then B bodies and lids in a 30 × 10 cm row. Occupied rectangles total 2 × 300 + 2 × 150 = 900 cm², half the nominal drawer base. The rows use a 40 × 25 cm envelope (1,000 cm²), leaving a nominal 20 cm deep strip.",
+        "The first row has zero lateral allowance. Measure flanges, divider thickness and finger access; rotate or separate stacks if needed. A 15 cm lid cannot stand upright on its 15 cm dimension in a 12 cm drawer, but a 10 cm lid may fit on edge if its holder and the actual opening permit. All dimensions are hypothetical, not product specifications or test results."
+      ]
+    },
+    {
+      "heading": "Compare access rather than footprint alone",
+      "paragraphs": [
+        "Try flat lid stacks and then a hybrid that keeps the most-used box assembled. Count unrelated pieces moved to retrieve a matching box and lid, and again to return them. Repeat after all seven boxes and lids in the example are back from washing. A layout tested only when half the boxes are in use is misleading.",
+        "Keep matching lids visible and leave room for the final returned lid. Do not force incompatible boxes together; follow manufacturer storage instructions. If neither arrangement works, move rarely used boxes to a secondary shelf before buying dividers."
+      ]
+    },
+    {
+      "heading": "Make your own return-test worksheet",
+      "paragraphs": [
+        "Write one row per compatible family using the fields below. Compare two arrangements with the same inventory. Reject any that fail physical fit or prevent the drawer closing normally. Among passing arrangements, choose the one with fewer unrelated pieces moved, not simply the smallest footprint.",
+        "Use the free studio planner to compare cabinet footprints and room circulation if you are considering furniture changes. It does not model drawer interiors; use your own measurements and physical trial for those."
+      ],
+      "bullets": [
+        "Family and peak simultaneous use; spare allowance",
+        "Measured body stack width × depth × height; lid stack dimensions",
+        "Retrieval moves and return moves",
+        "Full inventory returned: drawer closes and matching pieces accessible (pass/fail)"
+      ]
+    }
+  ],
+  "checklist": [
+    "Matched lids to bodies",
+    "Counted peak simultaneous use",
+    "Measured actual opening and full returned stacks",
+    "Compared two arrangements without buying organizers",
+    "Tested retrieval and return with the complete inventory"
+  ],
+  "related": [
+    "small-kitchen-counter-space",
+    "small-apartment-storage-audit"
+  ]
+},
+  {
   "slug": "suitcase-storage-small-apartment",
   "title": "Where to store suitcases in a small apartment",
   "description": "Compare suitcase storage by opening size, nesting footprint and retrieval clearance using a worked example and a practical fit worksheet.",
