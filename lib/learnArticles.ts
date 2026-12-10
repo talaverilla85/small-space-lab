@@ -35,7 +35,7 @@ export const learnArticles: LearnArticle[] = [
   "title": "How to store craft supplies in a small apartment without a craft room",
   "description": "Plan a portable craft kit, measure project storage and test a shared-table reset routine before buying organizers.",
   "category": "Storage",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "readTime": "6 min",
   "intro": "If your dining table doubles as a craft desk, organize around the next session and the next meal. Give the active project a portable home, keep frequently used tools together, and store reserve materials separately.",
   "quickAnswer": "Measure the largest unfinished project, choose a storage location that accepts it intact, and trial a portable kit over three sessions. Compare setup and reset time, not just container capacity.",
