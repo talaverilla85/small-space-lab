@@ -31,6 +31,71 @@ export type LearnArticle = {
 
 export const learnArticles: LearnArticle[] = [
   {
+  "slug": "craft-storage-small-apartment",
+  "title": "How to store craft supplies in a small apartment without a craft room",
+  "description": "Plan a portable craft kit, measure project storage and test a shared-table reset routine before buying organizers.",
+  "category": "Storage",
+  "updated": "2026-12-10",
+  "readTime": "6 min",
+  "intro": "If your dining table doubles as a craft desk, organize around the next session and the next meal. Give the active project a portable home, keep frequently used tools together, and store reserve materials separately.",
+  "quickAnswer": "Measure the largest unfinished project, choose a storage location that accepts it intact, and trial a portable kit over three sessions. Compare setup and reset time, not just container capacity.",
+  "sections": [
+    {
+      "heading": "Inventory projects before buying organizers",
+      "paragraphs": [
+        "For each hobby, record the largest unfinished piece, tools used every session, materials used occasionally, and whether the project can be moved without damage. This method is intended for dry, portable activities such as paper crafts and knitting, not solvents, hot tools or hazardous materials. Follow product instructions.",
+        "Separate active work, daily tools and reserve materials. Keep the active project on a tray or in a suitable container so that returning it to storage does not require sorting every component again."
+      ]
+    },
+    {
+      "heading": "Measure the shared table and storage opening",
+      "paragraphs": [
+        "In a hypothetical example, a 100 × 60 cm table has 6,000 square cm of surface. A 45 × 35 cm project tray and a 25 × 20 cm tool box occupy 2,075 square cm, about 35% of the table before working clearance.",
+        "Place them side by side along the long edge: the bounding rectangle is 70 × 35 cm, leaving a 30 cm end strip and a 25 cm front strip beside that rectangle. These strips do not guarantee comfortable working space. Lay out the actual project and test hand movement and seating.",
+        "A 40 cm wide cabinet opening cannot accept the tray straight in with its 45 cm side across the opening. Rotating it might work if the interior depth and access path allow it. Measure the actual tray including handles and test the maneuver."
+      ]
+    },
+    {
+      "heading": "Compare a shelf kit with a rolling cart",
+      "paragraphs": [
+        "A shelf-based kit uses existing storage and may require several trips. A rolling cart can consolidate trips but needs a parking place and a clear route both during use and after the table is reset.",
+        "A hypothetical 35 × 45 cm cart occupies 1,575 square cm of floor, excluding handles and movement space. If the only parking spot is in a walking route or door swing, reject that option. Check actual furniture dimensions and manufacturer instructions. Try carrying your existing kit before buying a cart."
+      ]
+    },
+    {
+      "heading": "Run a three-session reset trial",
+      "paragraphs": [
+        "Record setup time, reset time, number of trips, whether the unfinished project survived the move, and whether the table was fully available afterward.",
+        "For illustration only, four minutes of setup and six minutes of reset cost ten minutes per session. A kit taking two minutes each way costs four. At three sessions a week the difference would be eighteen minutes. Measure your own times rather than treating this example as a promised saving. If the faster system damages a project or blocks access, it fails regardless of time."
+      ],
+      "bullets": [
+        "Session 1: record the current routine without changing it.",
+        "Session 2: group the active project and frequently used tools into a portable kit.",
+        "Session 3: repeat with the full kit returned to its normal storage location; check whether the next meal can start without further clearing."
+      ]
+    },
+    {
+      "heading": "Choose the smallest system that passes",
+      "paragraphs": [
+        "Copy this worksheet for each setup: hobby | largest active project W × D × H | kit dimensions | storage opening | parking footprint | setup minutes | reset minutes | trips | table restored? | project intact?",
+        "Keep one active-project slot per simultaneous project, not one new organizer per hobby. When the slot fills, finish or deliberately relocate a project before adding another. For oversized projects that cannot move intact, schedule uninterrupted table time or evaluate a dedicated surface instead.",
+        "Use the studio apartment planner to mark any proposed cart or dedicated table, including its parked position. The planner helps assess room layout, not the fit of a tray inside a cabinet."
+      ]
+    }
+  ],
+  "checklist": [
+    "Measure the unfinished project and actual storage opening.",
+    "Keep active work separate from reserve materials.",
+    "Check the cart or kit parking location and access route.",
+    "Record setup and reset times over three sessions.",
+    "Confirm the table is fully restored and the project intact."
+  ],
+  "related": [
+    "small-apartment-storage-audit",
+    "remote-work-zone-in-a-studio-apartment"
+  ]
+},
+  {
   "slug": "food-container-storage-small-kitchen",
   "title": "How to organize food containers and lids in a small kitchen",
   "description": "Measure drawer capacity, match lid families and compare nested and assembled food-container storage with a worked example and a return test.",
