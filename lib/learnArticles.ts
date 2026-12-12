@@ -24,6 +24,7 @@ export type LearnArticle = {
   checklist?: string[];
   sources?: { label: string; url: string }[];
   related?: string[];
+  originalVisuals?: { hero: { src: string; alt: string; caption: string }; diagrams: { afterSection: number; src: string; alt: string; caption: string }[]; social: string };
   illustration?: { src: string; alt: string; caption: string };
   photo?: { src: string; alt: string; caption: string; credit: string; source: string };
   gallery?: { afterSection: number; src: string; alt: string; caption: string; credit: string; source: string }[];
@@ -37,6 +38,11 @@ export const learnArticles: LearnArticle[] = [
   "category": "Furniture",
   "updated": "2026-12-11",
   "readTime": "6 min",
+  "originalVisuals": {
+    "hero": {"src":"/images/sofa-delivery/route.webp","alt":"Illustrated apartment delivery route from building entrance through lift and corridor to living room","caption":"Original schematic illustration; not a measured building plan."},
+    "diagrams":[{"afterSection":2,"src":"/images/sofa-delivery/opening.webp","alt":"A 70 cm package centered in a 76 cm clear doorway, leaving 3 cm nominally on each side","caption":"Hypothetical straight-opening screen, not a handling clearance recommendation."},{"afterSection":3,"src":"/images/sofa-delivery/turn.webp","alt":"Overhead comparison of a straight corridor and an immediate right-angle turn beyond a doorway","caption":"Original schematic: a positive doorway screen does not establish turning feasibility."}],
+    "social":"/images/sofa-delivery/social.webp"
+  },
   "intro": "A sofa that fits your living room may never reach it. Check the delivered pieces against the entire access route before ordering, not just the front door.",
   "quickAnswer": "Get the packaged dimensions of every piece, measure actual clear openings and record the space around each turn. A positive width difference is only a straight-passage screen, not proof that the delivery will work.",
   "sections": [
