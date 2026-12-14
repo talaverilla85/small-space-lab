@@ -36,7 +36,7 @@ export const learnArticles: LearnArticle[] = [
   "title": "Will your sofa fit through the door? A delivery-route checklist",
   "description": "Measure the entire apartment delivery route, screen package dimensions and prepare a route worksheet before ordering a sofa.",
   "category": "Furniture",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "readTime": "6 min",
   "originalVisuals": {
     "hero": {"src":"/images/sofa-delivery/route.webp","alt":"Illustrated apartment delivery route from building entrance through lift and corridor to living room","caption":"Original schematic illustration; not a measured building plan."},
@@ -1171,7 +1171,7 @@ export const learnArticles: LearnArticle[] = [
       }
     ],
     checklist: ["Product W × D × H", "Packaging dimensions if available", "Building entrance", "Elevator or stairs", "Hallway turns", "Apartment door", "Room door", "Operating footprint"],
-    related: ["how-to-measure-a-studio-apartment", "choose-a-sofa-for-a-small-living-room", "bed-size-for-a-studio-apartment"]
+    related: ["how-to-measure-a-studio-apartment", "choose-a-sofa-for-a-small-living-room", "bed-size-for-a-studio-apartment", "sofa-delivery-route-checklist"]
   },
   {
     slug: "small-living-room-furniture-layout",
