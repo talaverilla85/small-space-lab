@@ -24,12 +24,87 @@ export type LearnArticle = {
   checklist?: string[];
   sources?: { label: string; url: string }[];
   related?: string[];
+  originalVisuals?: { hero: { src: string; alt: string; caption: string }; diagrams: { afterSection: number; src: string; alt: string; caption: string }[]; social: string };
   illustration?: { src: string; alt: string; caption: string };
   photo?: { src: string; alt: string; caption: string; credit: string; source: string };
   gallery?: { afterSection: number; src: string; alt: string; caption: string; credit: string; source: string }[];
 };
 
 export const learnArticles: LearnArticle[] = [
+  {
+  "slug": "sofa-delivery-route-checklist",
+  "title": "Will your sofa fit through the door? A delivery-route checklist",
+  "description": "Measure the entire apartment delivery route, screen package dimensions and prepare a route worksheet before ordering a sofa.",
+  "category": "Furniture",
+  "updated": "2026-12-14",
+  "readTime": "6 min",
+  "originalVisuals": {
+    "hero": {"src":"/images/sofa-delivery/route.webp","alt":"Illustrated apartment delivery route from building entrance through lift and corridor to living room","caption":"Original schematic illustration; not a measured building plan."},
+    "diagrams":[{"afterSection":2,"src":"/images/sofa-delivery/opening.webp","alt":"A 70 cm package centered in a 76 cm clear doorway, leaving 3 cm nominally on each side","caption":"Hypothetical straight-opening screen, not a handling clearance recommendation."},{"afterSection":3,"src":"/images/sofa-delivery/turn.webp","alt":"Overhead comparison of a straight corridor and an immediate right-angle turn beyond a doorway","caption":"Original schematic: a positive doorway screen does not establish turning feasibility."}],
+    "social":"/images/sofa-delivery/social.webp"
+  },
+  "intro": "A sofa that fits your living room may never reach it. Check the delivered pieces against the entire access route before ordering, not just the front door.",
+  "quickAnswer": "Get the packaged dimensions of every piece, measure actual clear openings and record the space around each turn. A positive width difference is only a straight-passage screen, not proof that the delivery will work.",
+  "sections": [
+    {
+      "heading": "Start with the delivered pieces",
+      "paragraphs": [
+        "Ask the seller for the dimensions of each delivered package and any permitted unpacked configuration. Modular sofas can have several differently shaped packages; the largest by volume is not necessarily the hardest to maneuver.",
+        "Record length, width and height including packaging. Ask which parts are manufacturer-removable, whether unpacking is permitted before entry, and whether room-of-choice delivery is included. Confirm the procedure and charges if access fails rather than assuming a return policy."
+      ]
+    },
+    {
+      "heading": "Measure the route from street to room",
+      "paragraphs": [
+        "Walk the route without carrying furniture. Record the building entrance, lift opening and interior, stair landings, corridors and final doorway. Measure the smallest actual clear width and height, accounting for the open door, handles and fixed obstructions.",
+        "For a turn, record both corridor widths, distance from the opening to the opposite wall and overhead restrictions. Ask building management about access arrangements and lift booking. Keep exits clear and do not remove fixtures or attempt a lifting trial."
+      ]
+    },
+    {
+      "heading": "Calculate a straight-opening screen",
+      "paragraphs": [
+        "Consider a hypothetical rigid package measuring 190 × 85 × 70 cm and a doorway with a clear width of 76 cm and height of 198 cm. With 70 cm across the opening and 85 cm vertically, the nominal width difference is 76 − 70 = 6 cm, or 3 cm each side if centered. With 85 cm across, the difference is −9 cm.",
+        "A nominal 80 cm frame would overstate the first width difference by 4 cm. Measure the actual opening. Even the positive result does not account for handling, package length or a turn immediately behind the door.",
+        "A hypothetical modular package measuring 95 × 65 × 55 cm has a nominal width difference of 21 cm with 55 cm across. That is a more promising straight-opening screen, not a delivery guarantee. Repeat for every package."
+      ]
+    },
+    {
+      "heading": "Treat corners as a separate problem",
+      "paragraphs": [
+        "A long package can pass an opening yet be unable to turn in the corridor beyond it. Do not extrapolate from a door diagonal or assume that standing a package upright solves the route. Height, depth, shape and handling space all matter.",
+        "Send a dimensioned sketch and the package list to the delivery provider. Ask for an access assessment if the route is uncertain. Only the provider can confirm its delivery method; a worksheet cannot establish safe handling."
+      ]
+    },
+    {
+      "heading": "Make a purchase decision worksheet",
+      "paragraphs": [
+        "Create one row for each package at each checkpoint. Record the checkpoint, actual clear width and height, approach depth, turn or obstacle, proposed orientation, nominal width and height differences, and provider response.",
+        "Use three preliminary statuses: missing measurement, orientation fails, and needs route confirmation. A zero or negative difference means reassess that orientation, not that every possible orientation fails. Do not order while required dimensions or delivery conditions remain unresolved.",
+        "Use the studio planner and sofa fit calculator for the final room arrangement only. Neither simulates a three-dimensional delivery route."
+      ]
+    }
+  ],
+  "checklist": [
+    "Obtain dimensions of every delivered package.",
+    "Measure actual clear openings and adjacent spaces.",
+    "Record turns, lift and stair restrictions.",
+    "Confirm delivery conditions and unresolved geometry with the provider.",
+    "Check final room layout separately."
+  ],
+  "sources": [
+    {
+      "label": "IKEA UK: delivery access guidance",
+      "url": "https://www.ikea.com/gb/en/customer-service/knowledge/articles/783e2g8e-9c75-462g-bd93-c31egdgf6951.html"
+    },
+    {
+      "label": "Crate & Barrel: how to measure furniture",
+      "url": "https://www.crateandbarrel.com/ideas-and-advice/how-to-measure-furniture"
+    }
+  ],
+  "related": [
+    "furniture-measuring-checklist"
+  ]
+},
   {
   "slug": "craft-storage-small-apartment",
   "title": "How to store craft supplies in a small apartment without a craft room",
@@ -1096,7 +1171,7 @@ export const learnArticles: LearnArticle[] = [
       }
     ],
     checklist: ["Product W × D × H", "Packaging dimensions if available", "Building entrance", "Elevator or stairs", "Hallway turns", "Apartment door", "Room door", "Operating footprint"],
-    related: ["how-to-measure-a-studio-apartment", "choose-a-sofa-for-a-small-living-room", "bed-size-for-a-studio-apartment"]
+    related: ["how-to-measure-a-studio-apartment", "choose-a-sofa-for-a-small-living-room", "bed-size-for-a-studio-apartment", "sofa-delivery-route-checklist"]
   },
   {
     slug: "small-living-room-furniture-layout",

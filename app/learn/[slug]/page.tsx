@@ -24,9 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical: "/learn/" + article.slug },
     openGraph: {
       type: "article",
+      ...(article.originalVisuals ? { images: [{ url: article.originalVisuals.social, width: 1200, height: 630, alt: article.originalVisuals.hero.alt }] } : {}),
       title: article.title,
       description: article.description,
     },
+    ...(article.originalVisuals ? { twitter: { card: "summary_large_image", title: article.title, description: article.description, images: [article.originalVisuals.social] } } : {}),
   };
 }
 
@@ -34,9 +36,9 @@ export default async function LearnArticlePage({ params }: Props) {
   const { slug } = await params;
   const article = getLearnArticle(slug);
   if (!article) notFound();
-  const coverPhoto = article.photo ?? getEditorialPhoto(article.slug);
+  const coverPhoto = article.originalVisuals ? undefined : article.photo ?? getEditorialPhoto(article.slug);
   const depth = getLearnArticleDepth(article.slug);
-  const galleryPhotos = article.gallery ?? getEditorialGallery(article.slug);
+  const galleryPhotos = article.originalVisuals ? undefined : article.gallery ?? getEditorialGallery(article.slug);
 
   const related = (article.related || [])
     .map((relatedSlug) => learnArticles.find((candidate) => candidate.slug === relatedSlug))
@@ -46,6 +48,7 @@ export default async function LearnArticlePage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: article.title,
+    ...(article.originalVisuals ? { image: "https://smallspaceplanner.com" + article.originalVisuals.hero.src } : {}),
     description: article.description,
     datePublished: article.updated,
     dateModified: article.updated,
@@ -88,6 +91,12 @@ export default async function LearnArticlePage({ params }: Props) {
               <p>{article.quickAnswer}</p>
             </section>
 
+            {article.originalVisuals ? (
+              <figure style={{ margin: "1.5rem 0 2rem" }}>
+                <Image src={article.originalVisuals.hero.src} alt={article.originalVisuals.hero.alt} width={1200} height={800} sizes="(max-width: 900px) 100vw, 760px" priority style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
+                <figcaption>{article.originalVisuals.hero.caption}</figcaption>
+              </figure>
+            ) : null}
             {coverPhoto ? (
               <figure style={{ margin: "1.5rem 0 2rem" }}>
                 {/* Pexels CDN: photograph is licensed for commercial editorial use. */}
@@ -147,6 +156,12 @@ export default async function LearnArticlePage({ params }: Props) {
                     <figcaption style={{ fontSize: "0.9rem", opacity: 0.8, marginTop: "0.65rem" }}>{article.illustration.caption}</figcaption>
                   </figure>
                 ) : null}
+                {article.originalVisuals?.diagrams.filter((item) => item.afterSection === sectionIndex).map((item) => (
+                  <figure key={item.src} style={{ margin: "2.25rem 0" }}>
+                    <Image src={item.src} alt={item.alt} width={1200} height={800} sizes="(max-width: 900px) 100vw, 760px" style={{ width: "100%", height: "auto", borderRadius: "16px" }} />
+                    <figcaption>{item.caption}</figcaption>
+                  </figure>
+                ))}
                 {galleryPhotos?.filter((item) => item.afterSection === sectionIndex).map((item) => (
                   <figure key={item.src + sectionIndex} style={{ margin: "2.25rem 0" }}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}

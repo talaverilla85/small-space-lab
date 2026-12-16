@@ -684,3 +684,10 @@ body{background:var(--paper);color:var(--ink);}
 @media(max-width:700px){
   .learn-decision-grid,.learn-decision-rule{grid-template-columns:1fr}
 }
+
+/* Keep Learn grid tracks within the viewport, including intrinsic image widths. */
+.learn-article-layout > * { min-width: 0; }
+.learn-prose { overflow-wrap: anywhere; }
+.learn-prose figure { max-width: 100%; }
+@media (max-width: 900px) { .learn-article-layout { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 620px) { .learn-article-hero h1 { font-size: clamp(32px, 9vw, 48px); overflow-wrap: anywhere; } }
