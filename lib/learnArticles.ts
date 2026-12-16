@@ -44,7 +44,7 @@ export const learnArticles: LearnArticle[] = [
     {
       "heading": "Count the towels that need a home",
       "paragraphs": [
-        "List towels in use, clean replacements and guest reserves separately. For a hypothetical two-person household, two towels in use, two clean replacements per person and two guest towels means eight towels total, six in clean storage when the other two are in use. This is an inventory example, not a hygiene recommendation. Adjust for your laundry schedule and personal needs. Check where the clean towels go when all eight are washed at once."
+        "List towels in use, clean replacements and guest reserves separately. For a hypothetical two-person household, two towels in use, two clean replacements per person and two guest towels means eight towels total, six in clean storage when the other two are in use. This is an inventory example, not a hygiene recommendation. Adjust for your laundry schedule and personal needs. Check where the clean towels go when all eight are washed at once. The six-towel shelf example below needs a separate temporary place for the remaining two until they return to use."
       ]
     },
     {
@@ -893,7 +893,7 @@ export const learnArticles: LearnArticle[] = [
         ]
       }
     ],
-    related: ["renter-friendly-storage-without-drilling", "small-apartment-storage-audit", "indoor-air-quality-in-a-small-apartment"]
+    related: ["towel-storage-no-linen-closet", "renter-friendly-storage-without-drilling", "small-apartment-storage-audit", "indoor-air-quality-in-a-small-apartment"]
   },
   {
     slug: "remote-work-zone-in-a-studio-apartment",
