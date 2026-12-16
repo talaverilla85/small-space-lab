@@ -33,6 +33,7 @@ export type LearnArticle = {
 export const learnArticles: LearnArticle[] = [
 {
   "slug": "towel-storage-no-linen-closet",
+  "originalVisuals": {"hero":{"src":"/images/towel-storage/hero.webp","alt":"Concept illustration of two stacks of folded towels in a compact cabinet","caption":"Original conceptual illustration, not a photograph."},"diagrams":[{"afterSection":1,"src":"/images/towel-storage/capacity.webp","alt":"Two stacks of three towels using 54 cm of shelf width and 18 cm of height","caption":"Hypothetical capacity screen; test actual folded towels and access."},{"afterSection":3,"src":"/images/towel-storage/drying.webp","alt":"Separate clean folded towel storage and hanging towel drying location","caption":"Original conceptual comparison of clean storage and drying."}],"social":"/images/towel-storage/social.webp"},
   "title": "Where to store towels when you have no linen closet",
   "description": "Calculate towel shelf capacity, separate clean reserves from drying towels, and test a compact storage routine before buying furniture.",
   "category": "Storage",
