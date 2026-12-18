@@ -21,7 +21,7 @@ export function LearnCardVisual({ article }: Props) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={photo.src}
-          srcSet={`${base}&w=480 480w, ${base}&w=800 800w, ${base}&w=1200 1200w`}
+          srcSet={photo.src.startsWith("https://images.pexels.com/") ? `${base}&w=480 480w, ${base}&w=800 800w, ${base}&w=1200 1200w` : undefined}
           sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 33vw"
           alt={photo.alt}
           width={1200}
