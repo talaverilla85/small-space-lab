@@ -32,6 +32,74 @@ export type LearnArticle = {
 
 export const learnArticles: LearnArticle[] = [
 {
+  "slug": "paperwork-storage-small-apartment",
+  "title": "How to organize paperwork in a small apartment without a home office",
+  "description": "Measure a compact mail station, compare file storage orientations and build a weekly paperwork routine without buying a filing cabinet.",
+  "category": "Storage",
+  "updated": "2026-12-18",
+  "readTime": "6 min",
+  "intro": "A filing cabinet is not the first thing you need. Separate incoming mail, papers requiring action and records you must retain. Give each a measured home rather than letting the kitchen table become an archive.",
+  "quickAnswer": "Use a small incoming queue, a separate action folder with deadline reminders, and a dry, appropriately secure archive. Measure actual folders and the space needed to retrieve them before buying storage.",
+  "sections": [
+    {
+      "heading": "Size the incoming queue",
+      "paragraphs": [
+        "For seven days measure the thickness of papers that need temporary storage after removing obvious non-sensitive junk. Record urgent deadlines immediately; never wait for the weekly reset to handle a deadline.",
+        "Hypothetical example: 12 mm of retained incoming mail per week, with a weekly review and one missed review allowed, requires 24 mm of usable stack depth. A 40 mm usable slot leaves 16 mm nominal spare. Measure envelopes and folders as well as paper; advertised exterior size is not usable capacity. This is a capacity screen, not permission to delay urgent mail."
+      ]
+    },
+    {
+      "heading": "Fit the archive",
+      "paragraphs": [
+        "A4 is 210 × 297 mm; US Letter is 216 × 279 mm. Measure the actual folder, including tabs. Suppose your folders measure 24 × 32 cm and the stack is 9 cm thick. A shelf opening 35 cm wide, 28 cm deep and 25 cm high cannot hold the folders upright with 32 cm vertical, but may hold them flat with 32 cm across the width and 24 cm depth. Check the actual box and retrieval clearance.",
+        "An upright alternative with 35 cm clear height and 28 cm depth needs the folder's 24 cm dimension along the depth and the 9 cm stack across the width, plus actual container walls and room to grip. Do not bend originals to force fit."
+      ]
+    },
+    {
+      "heading": "Compare three arrangements",
+      "paragraphs": [
+        "A shallow entry tray is useful for incoming mail but exposes private details. A portable closed file box can be moved to the table for sorting and returned to a dry cupboard. A drawer can hide paperwork but may make action items invisible; pair it with calendar reminders.",
+        "Keep confidential originals in appropriately secure storage, not a shared entry tray. Do not assume a decorative box protects against fire, water or theft."
+      ]
+    },
+    {
+      "heading": "A ten-minute reset",
+      "paragraphs": [
+        "Open mail promptly, record deadlines, move action items into one folder, file records after action, and dispose securely of sensitive papers only when no longer required. Retention and original-document requirements vary by jurisdiction and purpose; check the issuing authority before destroying anything.",
+        "If scanning is appropriate, check readability and backups first. The US Federal Trade Commission recommends securing personal records and shredding sensitive documents when disposal is appropriate. Check local rules and whether originals are required; do not apply US retention periods worldwide. This guide is not legal or tax advice."
+      ]
+    },
+    {
+      "heading": "Test the arrangement before buying",
+      "paragraphs": [
+        "Worksheet: location | actual opening W × D × H | largest folder | measured stack | retrieval clearance | privacy | next review date.",
+        "Test retrieval and return with the fullest expected stack. Reject locations that obstruct exits or expose private records. Use the apartment planner to compare cabinet footprints and circulation, not internal folder fit."
+      ]
+    }
+  ],
+  "checklist": [
+    "Measure one week of incoming papers.",
+    "Record deadlines immediately.",
+    "Measure folders, tabs and usable openings.",
+    "Test retrieval and return.",
+    "Secure confidential originals and verify retention rules.",
+    "Review the queue weekly."
+  ],
+  "sources": [
+    {
+      "label": "FTC: protecting personal information",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/06/protecting-your-personal-information-which-documents-keep-which-shred"
+    },
+    {
+      "label": "CHADD: organizing home and office space",
+      "url": "https://chadd.org/for-adults/organizing-the-home-and-office-space/"
+    }
+  ],
+  "related": [
+    "small-apartment-storage-audit"
+  ]
+},
+{
   "slug": "towel-storage-no-linen-closet",
   "originalVisuals": {"hero":{"src":"/images/towel-storage/hero.webp","alt":"Concept illustration of two stacks of folded towels in a compact cabinet","caption":"Original conceptual illustration, not a photograph."},"diagrams":[{"afterSection":1,"src":"/images/towel-storage/capacity.webp","alt":"Two stacks of three towels using 54 cm of shelf width and 18 cm of height","caption":"Hypothetical capacity screen; test actual folded towels and access."},{"afterSection":3,"src":"/images/towel-storage/drying.webp","alt":"Separate clean folded towel storage and hanging towel drying location","caption":"Original conceptual comparison of clean storage and drying."}],"social":"/images/towel-storage/social.webp"},
   "title": "Where to store towels when you have no linen closet",
