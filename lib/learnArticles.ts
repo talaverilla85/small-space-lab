@@ -33,10 +33,11 @@ export type LearnArticle = {
 export const learnArticles: LearnArticle[] = [
 {
   "slug": "paperwork-storage-small-apartment",
+  "originalVisuals": {"hero": {"src": "/images/paperwork/hero.webp", "alt": "Concept illustration of incoming mail, action folder and archive on a compact shelf", "caption": "Original conceptual illustration, not a photograph."}, "diagrams": [{"afterSection": 0, "src": "/images/paperwork/queue.webp", "alt": "A 40 mm mail slot with two 12 mm weekly stacks and 16 mm spare", "caption": "Hypothetical queue capacity."}, {"afterSection": 1, "src": "/images/paperwork/fit.webp", "alt": "A 32 cm folder exceeds a 25 cm shelf height but may fit flat", "caption": "Conceptual orientation comparison; test actual fit."}], "social": "/images/paperwork/social.webp"},
   "title": "How to organize paperwork in a small apartment without a home office",
   "description": "Measure a compact mail station, compare file storage orientations and build a weekly paperwork routine without buying a filing cabinet.",
   "category": "Storage",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "readTime": "6 min",
   "intro": "A filing cabinet is not the first thing you need. Separate incoming mail, papers requiring action and records you must retain. Give each a measured home rather than letting the kitchen table become an archive.",
   "quickAnswer": "Use a small incoming queue, a separate action folder with deadline reminders, and a dry, appropriately secure archive. Measure actual folders and the space needed to retrieve them before buying storage.",
