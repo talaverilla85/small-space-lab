@@ -20,6 +20,14 @@ def check(slug, date, base=SITE):
         assert any(d.get('@type')=='Article' and d.get('datePublished')==date for d in data),str(data)[:320]
         images=p.locator('img[src*="images%2F"],img[src*="/images/"]')
         assert images.count()>=3, p.locator('img').evaluate_all('(xs)=>xs.map(x=>x.src)').__str__()[:250]
+        # For new guides the first figure is the cover. Require an explicit
+        # credit or generation disclosure there and on at least one other figure.
+        captions = [im.locator('xpath=ancestor::figure[1]/figcaption').inner_text().lower()
+                    for im in images.all()[:3]]
+        def attributed(caption):
+            return any(mark in caption for mark in ('photo by ', 'photo:', 'ai-generated', 'ai generated'))
+        assert attributed(captions[0]) and sum(map(attributed, captions)) >= 2, captions
+        assert len({im.get_attribute('src') for im in images.all()[:3]}) == 3, 'Repeated image'
         for im in images.all()[:3]:
             im.scroll_into_view_if_needed()
             assert im.evaluate('async i=>{await i.decode();return !!(i.alt && i.naturalWidth && i.width)}')

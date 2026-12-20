@@ -1,6 +1,28 @@
 import type { LearnArticle } from "./learnArticles";
 export const adjustableWallRailArticle: LearnArticle = {
   "slug": "adjustable-wall-rail-storage-small-apartment-2026",
+  "originalVisuals": {
+  "hero": {
+    "src": "/images/adjustable-wall-rail-storage-small-apartment-2026/cover.webp",
+    "alt": "Wall shelving extending behind a low chair in a living room",
+    "caption": "Use the chair as a reference when marking out shelf depth. This room illustrates a layout, not a specific rail system. Photo by Sacha Canivet / Unsplash."
+  },
+  "diagrams": [
+    {
+      "src": "/images/adjustable-wall-rail-storage-small-apartment-2026/detail-1.webp",
+      "alt": "Two bays of wall shelving holding books and small objects",
+      "caption": "Sketch the spacing between shelves around the tallest book you want to keep within reach. Photo by Haberdoedas / Unsplash.",
+      "afterSection": 3
+    },
+    {
+      "src": "/images/adjustable-wall-rail-storage-small-apartment-2026/detail-2.webp",
+      "alt": "Floor-to-ceiling wood shelving beside a living room entrance",
+      "caption": "Compare a full-height unit with the wall-mounted option at the point where you enter the room. Photo by Lisa Anna / Unsplash.",
+      "afterSection": 4
+    }
+  ],
+  "social": "/images/adjustable-wall-rail-storage-small-apartment-2026/share.webp"
+},
   "title": "Adjustable Wall-Rail Storage for Small Apartments: A Fit-First Guide",
   "description": "Plan adjustable wall-rail shelves for a small apartment: measure shelf depth, sort daily items, check anchors and loads, and compare renter-safe options.",
   "category": "Storage",
