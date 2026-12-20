@@ -232,3 +232,10 @@ Candidate 7559d154263d4f0c5748e1e71f9eac9d29b6ee13: recovered prior build/mobile
 ## 2026-12-20 01:07:48 UTC | VERIFIED
 85779455cb7765d8c6cf0b890855a94feef7cbc8 paperwork-storage-small-apartment. Build exit 0, GitHub quality and Vercel success. Production HTTP 200, canonical, index/follow, Article, Learn, sitemap, 390/390, 3 images decoded.
 Daily protocol supersedes earlier notes. Read only the tail. Prepare one direct child of main on editorial/daily-ready with the next dated guide first in lib/learnArticles.ts and new public/images/<folder>/*.webp only. Use JSON with quoted slug and updated. Publish exclusively via Daily guide on main. Push validates only. Schedule checks date, latest Vercel status plus 24h, current public library, sitemap, preview and unchanged base before fast-forward. Never force. Run scripts/check-guide.py SLUG YYYY-MM-DD to recover verification. Successful release job logs are the ongoing ledger. If stale, rebuild the candidate from current main with the correct date.
+## Photography | 2026-12-20
+Unsplash License https://unsplash.com/license (commercial editorial use, cropped and converted to WebP). Credits in figure captions. Cover also used for Learn and social.
+- Paperwork cover: Vitaly Gariev - https://unsplash.com/photos/man-sitting-at-table-reading-papers-with-breakfast-8DusFbeYa6o
+- Paperwork detail: Alexander Grey — https://unsplash.com/photos/pile-of-printing-papers-tn57JI3CewI
+- Gift wrap cover: Jess Bailey — https://unsplash.com/photos/gift-wrapping-with-scissors-ribbon-and-paper-XEJ5OJHPkog
+- Gift wrap detail: Connor Gan — https://unsplash.com/photos/rolls-of-christmas-wrapping-paper-DWIwSnwzg2g
+For new guides, prefer verified real photos for the hero and one interior, with one measured diagram. Never present an illustration as a photograph.

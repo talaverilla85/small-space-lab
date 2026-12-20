@@ -33,7 +33,28 @@ export type LearnArticle = {
 export const learnArticles: LearnArticle[] = [
 {
   "slug": "paperwork-storage-small-apartment",
-  "originalVisuals": {"hero": {"src": "/images/paperwork/hero.webp", "alt": "Concept illustration of incoming mail, action folder and archive on a compact shelf", "caption": "Original conceptual illustration, not a photograph."}, "diagrams": [{"afterSection": 0, "src": "/images/paperwork/queue.webp", "alt": "A 40 mm mail slot with two 12 mm weekly stacks and 16 mm spare", "caption": "Hypothetical queue capacity."}, {"afterSection": 1, "src": "/images/paperwork/fit.webp", "alt": "A 32 cm folder exceeds a 25 cm shelf height but may fit flat", "caption": "Conceptual orientation comparison; test actual fit."}], "social": "/images/paperwork/social.webp"},
+  "originalVisuals": {
+  "hero": {
+    "src": "/images/paperwork/cover.webp",
+    "alt": "A man reading a letter at the kitchen table over breakfast",
+    "caption": "If the kitchen table is where you open mail, keep a portable folder nearby so you can clear the table for meals. Photo by Vitaly Gariev / Unsplash."
+  },
+  "diagrams": [
+    {
+      "src": "/images/paperwork/detail.webp",
+      "alt": "Close view of loose papers stacked between colored folders",
+      "caption": "Include folders and envelopes when measuring the stack. They add bulk even when they hold only a few sheets. Photo by Alexander Grey / Unsplash.",
+      "afterSection": 0
+    },
+    {
+      "afterSection": 1,
+      "src": "/images/paperwork/fit.webp",
+      "alt": "A 32 cm folder exceeds a 25 cm shelf height but may fit flat",
+      "caption": "Conceptual orientation comparison; test actual fit."
+    }
+  ],
+  "social": "/images/paperwork/share.webp"
+},
   "title": "How to organize paperwork in a small apartment without a home office",
   "description": "Measure a compact mail station, compare file storage orientations and build a weekly paperwork routine without buying a filing cabinet.",
   "category": "Storage",
