@@ -43,7 +43,13 @@ if not preview:
     if day>now.date().isoformat(): stop('Future issue')
     assert day==now.date().isoformat(),'Refresh stale article date'
     ready=dt.datetime.fromisoformat(v['updated_at'].replace('Z','+00:00'))+dt.timedelta(days=1)
-    if now<ready: stop('Cooldown until '+ready.isoformat())
+    if now<ready:
+        seconds=(ready-now).total_seconds()
+        if seconds>300: stop('Cooldown until '+ready.isoformat())
+        if '--confirm' in sys.argv:
+            import time
+            time.sleep(seconds+2)
+            os.execv(sys.executable,[sys.executable,*sys.argv])
     assert api('commits/'+sha+'/status')['state']=='success','Unresolved preview'
     assert api('git/ref/heads/main')['object']['sha']==main
     sitemap=live('/sitemap.xml')

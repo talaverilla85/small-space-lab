@@ -3,7 +3,7 @@ on:
   push:
     branches: [editorial/daily-ready, editorial/daily-publisher]
   schedule:
-    - cron: '17 8,10,14,19 * * *'
+    - cron: '17 8,10,14,19,22,23 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -58,7 +58,7 @@ jobs:
     needs: [inspect, validate]
     if: github.event_name != 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 16
     permissions:
       contents: write
       statuses: read
@@ -83,7 +83,7 @@ jobs:
           python -m pip install playwright
           python -m playwright install chromium --only-shell
           for n in {1..18}; do
-            if curl -fsS https://smallspaceplanner.com/sitemap.xml | grep -Fq "/learn/$GUIDE<"; then
+            if curl -fsS https://smallspaceplanner.com/sitemap.xml -o /tmp/live.xml && grep -Fq "/learn/$GUIDE<" /tmp/live.xml; then
               python scripts/check-guide.py "$GUIDE" "$DAY" && exit 0
             fi
             sleep 15
