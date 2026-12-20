@@ -32,6 +32,93 @@ export type LearnArticle = {
 
 export const learnArticles: LearnArticle[] = [
 {
+  "slug": "wrapping-paper-storage-small-apartment",
+  "title": "How to store wrapping paper in a small apartment",
+  "description": "Compare a slim closet slot, an under-bed box and a flat gift-wrap file. Use a simple roll test to avoid a box that looks long enough but won\u2019t close.",
+  "category": "Storage",
+  "updated": "2026-12-21",
+  "readTime": "4 min",
+  "intro": "The last gift is wrapped. You have three long rolls, a handful of bows and a bag of tissue paper. They came out of the same shop, but trying to put them all in one box is how the bows get flattened and the lid ends up balanced on a cardboard tube.",
+  "quickAnswer": "Separate the supplies by shape. Stand full rolls in a narrow, supported closet slot or lay them in a box measured on the inside. File flat sheets with gift bags. Keep the tape, tags and scissors in a small pouch you can take to the table.",
+  "sections": [
+    {
+      "heading": "Measure the tube before you measure the room",
+      "paragraphs": [
+        "The length printed on a roll can be misleading. A VINTERFINT roll listed as 3 m by 0.7 m contains three metres of paper along the direction you unroll it. The package is only 70 cm long. That shorter dimension is the one you need for storage.",
+        "Line up your rolls against a wall. Measure from the wall to the far end of the longest tube, including any projecting cardboard. Then measure across the fattest roll. A mostly empty tube still needs its full length, even though its diameter has shrunk.",
+        "Cut a strip of scrap cardboard to the length and diameter of the widest roll you need to fit. If another roll is longer, use that length instead. Take the strip shopping. It is easier to try it in the bottom of a bin than to compare several sets of numbers on your phone."
+      ]
+    },
+    {
+      "heading": "Why a 74.6 cm box can be too short for a 70 cm roll",
+      "paragraphs": [
+        "Consider the published dimensions of the Sterilite 41 Qt. Storage Box, model 2260. Its outside length is 29\u215c inches, about 74.6 cm. The inside length at the bottom is 26\u215c inches, about 67.0 cm. A 70 cm roll seems to have 4.6 cm to spare from the outside. Laid straight along the bottom, it comes up about 3 cm short of the space it needs.",
+        "Could the roll go diagonally? The bottom is about 38.7 cm wide, so a line from corner to corner measures about 77.4 cm. A roll has thickness, though. For a 70 by 5 cm cardboard strip turned 28 degrees, the width needed is about 37.3 cm and the length needed is 64.2 cm. That leaves only 1.4 cm across the width for rounded corners and other obstructions.",
+        "Try the strip with the lid on. If it bends, or if you have to take out every other supply to lift it free, try another location. These calculations are a planning example based on published sizes. We haven\u2019t tested these two products together."
+      ]
+    },
+    {
+      "heading": "Choose the spot you can actually open",
+      "paragraphs": [
+        "Closet side gap. Try a tall, stable container on the closet floor beside the hanging clothes. Four rolls measuring 5 cm across form a 10 by 10 cm square in two rows of two. A clear 12 by 12 cm opening gives 2 cm of total play in each direction. Check the narrowest point inside the base and make sure the container stays upright with one roll left.",
+        "Under the bed. Measure below the lowest rail along the way out. A 15.2 cm tall box under a 16 cm rail has only 8 mm of nominal clearance. Try the loaded box on your actual rug and check that the nightstand leaves room to pull it out.",
+        "Flat file. If you wrap books and small gifts, keep folded sheets in a large gift bag with handles. Slip smaller bags inside it by size. Save the straight rolls for large parcels or paper that looks poor with fold lines."
+      ]
+    },
+    {
+      "heading": "Make the next gift easy to wrap",
+      "paragraphs": [
+        "Use a loose paper band around each part-used roll. Write the remaining usable width on the band if you\u2019ve cut away part of the sheet. Keep adhesive off the printed surface.",
+        "Put bows in a separate lidded container and store the tool pouch out of children\u2019s reach. A single envelope for small offcuts makes a useful limit. When it fills up, keep the pieces that will cover a gift you actually give.",
+        "Before you put everything away, pretend you need to wrap a paperback. Can you reach the paper, tape and a tag without moving the laundry basket or emptying a drawer? If the answer is no, put the everyday supplies closer to the front and leave the seasonal rolls at the back."
+      ]
+    }
+  ],
+  "checklist": [
+    "Measure the longest core and widest roll.",
+    "Check the inside base, lid and retrieval path.",
+    "Test the cardboard strip with other supplies in place.",
+    "Separate crushable bows from flat paper.",
+    "Try retrieving one roll and returning it."
+  ],
+  "related": [
+    "under-bed-storage-that-stays-usable",
+    "craft-storage-small-apartment"
+  ],
+  "sources": [
+    {
+      "label": "IKEA VINTERFINT roll and package measurements",
+      "url": "https://www.ikea.com/es/en/p/vinterfint-gift-wrap-roll-double-sided-multicolour-red-30603023/"
+    },
+    {
+      "label": "Sterilite 2260 exterior and interior dimensions",
+      "url": "https://www.sterilite.com/product/41-qt-storage-box-2/?variation_sku=22608006F"
+    }
+  ],
+  "originalVisuals": {
+  "hero": {
+    "src": "/images/gift-wrap/cover.webp",
+    "alt": "Gold paper, ribbon and scissors on a table with a half-wrapped gift",
+    "caption": "Gather the tools you use for one parcel before deciding how much storage you need. Photo by Jess Bailey / Unsplash."
+  },
+  "social": "/images/gift-wrap/share.webp",
+  "diagrams": [
+    {
+      "afterSection": 1,
+      "src": "/images/gift-wrap/fit.webp",
+      "alt": "A 70 cm roll is shorter than the 74.6 cm exterior but longer than the 67 cm inside base.",
+      "caption": "Rounded metric dimensions for a straight fit at the bottom of the example box."
+    },
+    {
+      "src": "/images/gift-wrap/detail.webp",
+      "alt": "Rows of patterned gift wrap arranged side by side on a display rack",
+      "caption": "Choose the rolls you actually use before sizing a container. A shop display holds far more than most homes need. Photo by Connor Gan / Unsplash.",
+      "afterSection": 2
+    }
+  ]
+}
+},
+{
   "slug": "paperwork-storage-small-apartment",
   "originalVisuals": {
   "hero": {
