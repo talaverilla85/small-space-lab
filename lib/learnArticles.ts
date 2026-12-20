@@ -37,9 +37,9 @@ export const learnArticles: LearnArticle[] = [
   "title": "How to organize paperwork in a small apartment without a home office",
   "description": "Measure a compact mail station, compare file storage orientations and build a weekly paperwork routine without buying a filing cabinet.",
   "category": "Storage",
-  "updated": "2026-12-19",
-  "readTime": "6 min",
-  "intro": "A filing cabinet is not the first thing you need. Separate incoming mail, papers requiring action and records you must retain. Give each a measured home rather than letting the kitchen table become an archive.",
+  "updated": "2026-12-20",
+  "readTime": "4 min",
+  "intro": "When the kitchen table doubles as a desk, the hardest part of handling mail is clearing the table for dinner without losing the one letter you need tomorrow. Separate incoming mail, papers requiring action and records you must retain. Give each a measured home rather than letting the kitchen table become an archive.",
   "quickAnswer": "Use a small incoming queue, a separate action folder with deadline reminders, and a dry, appropriately secure archive. Measure actual folders and the space needed to retrieve them before buying storage.",
   "sections": [
     {
@@ -66,6 +66,7 @@ export const learnArticles: LearnArticle[] = [
     {
       "heading": "A ten-minute reset",
       "paragraphs": [
+        "For example, a permission slip that needs a signature goes in the action folder with a reminder for tonight. A receipt for an item you might return goes in a dated sleeve with the return deadline on your calendar. Once the slip is signed, put it straight in the school bag.",
         "Open mail promptly, record deadlines, move action items into one folder, file records after action, and dispose securely of sensitive papers only when no longer required. Retention and original-document requirements vary by jurisdiction and purpose; check the issuing authority before destroying anything.",
         "If scanning is appropriate, check readability and backups first. The US Federal Trade Commission recommends securing personal records and shredding sensitive documents when disposal is appropriate. Check local rules and whether originals are required; do not apply US retention periods worldwide. This guide is not legal or tax advice."
       ]
@@ -73,7 +74,7 @@ export const learnArticles: LearnArticle[] = [
     {
       "heading": "Test the arrangement before buying",
       "paragraphs": [
-        "Worksheet: location | actual opening W × D × H | largest folder | measured stack | retrieval clearance | privacy | next review date.",
+        "Try a cardboard mock-up. For the shelf above, a box measuring 34 by 27 cm outside leaves just 1 cm across the width and 1 cm at the back. If a handle projects another 2 cm, the cupboard door may catch. Close the door, then try removing the box with one hand.",
         "Test retrieval and return with the fullest expected stack. Reject locations that obstruct exits or expose private records. Use the apartment planner to compare cabinet footprints and circulation, not internal folder fit."
       ]
     }
@@ -1264,7 +1265,7 @@ export const learnArticles: LearnArticle[] = [
       }
     ],
     checklist: ["Three-day clutter observation", "Point-of-use check", "Container size check", "Access-effort check", "Rare items moved out of prime zones", "New capacity added only after audit"],
-    related: ["small-entryway-storage-system", "under-bed-storage-that-stays-usable", "renter-friendly-storage-without-drilling"]
+    related: ["paperwork-storage-small-apartment", "small-entryway-storage-system", "under-bed-storage-that-stays-usable", "renter-friendly-storage-without-drilling"]
   },
   {
     slug: "furniture-measuring-checklist",
